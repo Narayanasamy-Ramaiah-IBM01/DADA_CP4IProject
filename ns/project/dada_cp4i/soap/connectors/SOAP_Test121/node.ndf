@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">webServiceDescriptor</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">project.dada_cp4i.soap.connectors:SOAP_Test121</value>
+  <value name="node_pkg">DADA_CP4IProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="createdDate">2026-12-08T15:56:22.295729646Z</value>
+    <value name="lastModifiedDate">2026-12-08T15:56:22.295729646Z</value>
+  </record>
+  <value name="is_public">false</value>
+  <Boolean name="inbound">false</Boolean>
+  <Boolean name="WSICompliant">false</Boolean>
+  <value name="SOAPProtocol">SOAP 1.2 Protocol</value>
+  <value name="targetNamespace">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/wsd/SOAP_WSDL</value>
+  <Boolean name="attachmentEnabled">false</Boolean>
+  <number name="mtomThreshold" type="Integer">0</number>
+  <array name="externalWSDLSources" type="record" depth="1">
+    <record javaclass="com.wm.util.Values">
+      <value name="contextURI">http://localhost:5555/</value>
+      <value name="locationURI">project.dada_cp4i.soap.connectors.SOAP_Test121?wsdl=wsdl0</value>
+      <null name="source"/>
+      <number name="type" type="Integer">1</number>
+    </record>
+  </array>
+  <value name="externalWSDLURL">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/ws/v2/flaa926398fbf9431284c22cbb97986820/SOAP_WSDL?wsdl</value>
+  <value name="WSDLURL">http://default-designtime-is-98bb4489c-q5svg:5555/ws/project.dada_cp4i.soap.connectors:SOAP_Test121?WSDL</value>
+  <value name="definitionName">SOAP_WSDL</value>
+  <value name="version">V_12_1</value>
+  <value name="schemaDomain">ca78f748e0874940861693f96af0fecf</value>
+  <Boolean name="rawArray">true</Boolean>
+  <array name="handlerList" type="record" depth="1">
+  </array>
+  <array name="binderList" type="record" depth="1">
+    <record javaclass="com.wm.util.Values">
+      <value name="binderName">SOAP_WSDL_Binder</value>
+      <value name="portAddress">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/ws/v2/flaa926398fbf9431284c22cbb97986820/SOAP_WSDL/SOAP_WSDL_Port</value>
+      <value name="bindingName">SOAP_WSDL_Binder</value>
+      <value name="bindingStyle">document</value>
+      <value name="bindingUse">literal</value>
+      <value name="bindingType">SOAP</value>
+      <value name="portName">SOAP_WSDL_Port</value>
+      <value name="portTypeName">SOAP_WSDL_PortType</value>
+      <value name="bindingTransport">http://schemas.xmlsoap.org/soap/http</value>
+      <value name="transportType">https</value>
+      <record name="operationMap" javaclass="com.wm.util.Values">
+        <value name="SOAP_WSDL_Binder_mathIntTest">mathIntTest</value>
+      </record>
+      <value name="SOAPProtocol">SOAP 1.2 Protocol</value>
+      <value name="SOAPDirective">ws</value>
+      <Boolean name="useCSQ">false</Boolean>
+    </record>
+  </array>
+  <array name="operationList" type="record" depth="1">
+    <record javaclass="com.wm.util.Values">
+      <value name="operationName">mathIntTest</value>
+      <value name="serviceName">project.dada_cp4i.soap.connectors.SOAP_Test121_.connectors:SOAP_WSDL_PortType_mathIntTest</value>
+      <value name="originalMEPType">MEP_URI_IN_ONLY</value>
+      <record name="requestElement" javaclass="com.wm.util.Values">
+        <array name="headers" type="record" depth="1">
+        </array>
+        <record name="body" javaclass="com.wm.util.Values">
+          <value name="name">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/wsd/SOAP_WSDL:SOAP_WSDL_PortType_mathIntTest_Input</value>
+          <value name="docType">project.dada_cp4i.soap.connectors.SOAP_Test121_.docTypes:SOAP_WSDL_PortType_mathIntTest_Input</value>
+          <value name="nsOwner">project.dada_cp4i.soap.connectors.SOAP_Test121_.docTypes:SOAP_WSDL_PortType_mathIntTest_Input</value>
+          <number name="nsOwnerType" type="Integer">3</number>
+          <Boolean name="addedByClient">false</Boolean>
+          <null name="originalDocName"/>
+        </record>
+        <array name="faults" type="record" depth="1">
+        </array>
+      </record>
+      <record name="responseElement" javaclass="com.wm.util.Values">
+        <array name="headers" type="record" depth="1">
+        </array>
+        <record name="body" javaclass="com.wm.util.Values">
+          <value name="name">:</value>
+          <number name="nsOwnerType" type="Integer">3</number>
+          <Boolean name="addedByClient">false</Boolean>
+          <null name="originalDocName"/>
+        </record>
+        <array name="faults" type="record" depth="1">
+        </array>
+      </record>
+    </record>
+  </array>
+  <record name="namespaces" javaclass="com.wm.util.Values">
+    <value name="wsdl">http://schemas.xmlsoap.org/wsdl/</value>
+    <value name="soapjms">http://www.w3.org/2010/soapjms/</value>
+    <value name="mime">http://schemas.xmlsoap.org/wsdl/mime/</value>
+    <value name="tns">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/wsd/SOAP_WSDL</value>
+    <value name="xsd">http://www.w3.org/2001/XMLSchema</value>
+    <value name="http">http://schemas.xmlsoap.org/wsdl/http/</value>
+    <value name="soap12">http://schemas.xmlsoap.org/wsdl/soap12/</value>
+    <value name="soap">http://schemas.xmlsoap.org/wsdl/soap/</value>
+    <value name="soapenc">http://schemas.xmlsoap.org/soap/encoding/</value>
+  </record>
+  <Boolean name="HeadersInPipelineEnabled">false</Boolean>
+  <Boolean name="validateSOAPResponse">true</Boolean>
+  <Boolean name="validateSchemaUsingXerces">false</Boolean>
+  <Boolean name="enableCompatibility">false</Boolean>
+  <Boolean name="omitXSDAny">true</Boolean>
+  <array name="policyIds" type="value" depth="1">
+  </array>
+  <Boolean name="registerDoctypes">true</Boolean>
+  <Boolean name="allTypes">false</Boolean>
+  <Boolean name="generateXOPObjectForBase64Binary">false</Boolean>
+  <value name="originURI">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/ws/v2/flaa926398fbf9431284c22cbb97986820/SOAP_WSDL?wsdl</value>
+  <value name="modifiable">false</value>
+  <value name="externalServiceName">{https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/wsd/SOAP_WSDL}SOAP_WSDL</value>
+  <array name="policyAttachmentList" type="record" depth="1">
+  </array>
+  <Boolean name="filterLoginCredentials">false</Boolean>
+</Values>

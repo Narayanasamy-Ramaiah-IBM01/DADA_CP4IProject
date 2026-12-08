@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <record name="record" javaclass="com.wm.util.Values">
+    <value name="node_type">record</value>
+    <value name="node_subtype">unknown</value>
+    <value name="node_nsName">project.dada_cp4i.soap.connectors.SOAP_Test121_.docTypes:docTypeRef_tns_mathIntTest</value>
+    <value name="node_pkg">DADA_CP4IProject</value>
+    <value name="is_public">false</value>
+    <value name="field_type">record</value>
+    <value name="field_dim">0</value>
+    <value name="nillable">true</value>
+    <value name="form_qualified">false</value>
+    <value name="is_global">false</value>
+    <value name="schemaDomain">ca78f748e0874940861693f96af0fecf</value>
+    <value name="docTypeDomain">9f4e8fdb98174ee98bb3b68f23f18c2b</value>
+    <value name="originURI">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/ws/v2/flaa926398fbf9431284c22cbb97986820/SOAP_WSDL?wsdl</value>
+    <array name="rec_fields" type="record" depth="1">
+    </array>
+    <record name="schemaType" javaclass="com.wm.util.Values">
+      <value name="xmlns">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/wsd/SOAP_WSDL</value>
+      <value name="ncName">mathIntTest</value>
+    </record>
+    <value name="schemaRegistered">true</value>
+    <value name="modifiable">false</value>
+    <value name="parentWsd">project.dada_cp4i.soap.connectors:SOAP_Test121</value>
+  </record>
+</Values>
