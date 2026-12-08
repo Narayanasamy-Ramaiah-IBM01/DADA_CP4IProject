@@ -18,78 +18,6 @@ packages:
   wpmServer: https://packages.webmethods.io
   wpmRegistry: supported
 services:
-- serviceName: project.dada_cp4i.WmSalesforceProvider.com_webmethods_cloudstreams_salesforce_v53.connections:soapCRMTest
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.23
-- serviceName: project.dada_cp4i.ftp.connections:FTP_TEST
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.23
-- serviceName: project.dada_cp4i.integrations:FTP_TEST
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.23
-- serviceName: pub.client.ftp:ls
-  packages:
-  - name: WmPublic
-    version: 12.1.0.0.1126
-- serviceName: project.dada_cp4i.integrations:GlobalVarTest
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.23
-- serviceName: TPP11:readGlobalVariable
-  packages:
-  - name: TPP11
-    version: "1.0"
-- serviceName: pub.string:concat
-  packages:
-  - name: WmPublic
-    version: 12.1.0.0.1126
-- serviceName: project.dada_cp4i.integrations:ftp_flow
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.23
-- serviceName: project.dada_cp4i.integrations:smtp_test
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.23
-- serviceName: pub.client:smtp
-  packages:
-  - name: WmPublic
-    version: 12.1.0.0.1126
-- serviceName: project.dada_cp4i.integrations:soapCloudStream
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.23
 - serviceName: project.dada_cp4i.WmSalesforceProvider.com_webmethods_cloudstreams_salesforce_v53.operations.actions:TestCRM
   packages:
   - name: DADA_CP4IProject
@@ -97,7 +25,63 @@ services:
   - name: TPP11
     version: "1.0"
   - name: WmSalesforceProvider
-    version: 12.0.0.0.23
+    version: 12.0.0.0.25
+- serviceName: project.dada_cp4i.integrations:FTP_TEST
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+- serviceName: pub.client.ftp:ls
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1223
+- serviceName: project.dada_cp4i.integrations:GlobalVarTest
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+- serviceName: TPP11:readGlobalVariable
+  packages:
+  - name: TPP11
+    version: "1.0"
+- serviceName: pub.string:concat
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1223
+- serviceName: project.dada_cp4i.integrations:ftp_flow
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+- serviceName: project.dada_cp4i.integrations:smtp_test
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+- serviceName: pub.client:smtp
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1223
+- serviceName: project.dada_cp4i.integrations:soapCloudStream
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
 - serviceName: project.dada_cp4i.integrations:soapTest
   packages:
   - name: DADA_CP4IProject
@@ -105,7 +89,7 @@ services:
   - name: TPP11
     version: "1.0"
   - name: WmSalesforceProvider
-    version: 12.0.0.0.23
+    version: 12.0.0.0.25
 - serviceName: project.dada_cp4i.soap.connectors.SOAPTest_.connectors:Soap_WSDL_PortType_SOAPTest
   packages:
   - name: DADA_CP4IProject
@@ -113,4 +97,42 @@ services:
   - name: TPP11
     version: "1.0"
   - name: WmSalesforceProvider
-    version: 12.0.0.0.23
+    version: 12.0.0.0.25
+- serviceName: project.dada_cp4i.soap.connections:tests111
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+- serviceName: project.dada_cp4i.soap.connectors.SOAP_Test121_.connectors:SOAP_WSDL_PortType_mathIntTest
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
+- serviceName: pub.client:soapClient
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1223
+configurationVariables:
+  jdbc.SAP TxStore Pool.maxConns: "10"
+  jdbcfunc.SAPTxStore.failFastMode: false
+  jdbc.SAP TxStore Pool.poolThreshold: "0"
+  jdbc.SAP TxStore Pool.dbURL: jdbc:mysql://localhost:3306/SAPTRANSACTIONSTORE?useSSL=false&characterEncoding=utf-8&autoReconnect=true&maxReconnects=5&sessionVariables=wait_timeout=2147483
+  jdbc.SAP TxStore Pool.spyenabled: "false"
+  jdbc.SAP TxStore Pool.useSSL: "false"
+  jdbc.SAP TxStore Pool.waitingThread: "10"
+  jdbc.SAP TxStore Pool.description: Connection Pool for the SAP Transaction Store
+  jdbc.SAP TxStore Pool.password: "{AES}nrGf3u7Wt20hFBGh5ZeEuQ=="
+  jdbc.SAP TxStore Pool.spyparms: SpyAttributes=(log=(file)logs/spy/SAP_TxStore_Pool.log;logTName=yes;timestamp=yes)
+  jdbc.SAP TxStore Pool.snoopenabled: "false"
+  jdbc.SAP TxStore Pool.snoopparms: ddtdbg.ProtocolTraceEnable=true;ddtdbg.ProtocolTraceMaxline=16;ddtdbg.ProtocolTraceLocation=logs/snoop/SAP_TxStore_Pool.log;ddtdbg.ProtocolTraceShowTime=true
+  jdbc.SAP TxStore Pool.expireTime: "60000"
+  jdbc.SAP TxStore Pool.minConns: "5"
+  jdbc.SAP TxStore Pool.userid: root
+  jdbc.SAP TxStore Pool.driverAlias: MySQL CC Driver
+  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
