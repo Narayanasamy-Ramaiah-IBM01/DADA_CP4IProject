@@ -134,6 +134,14 @@ services:
     version: "1.0"
   - name: WmSalesforceProvider
     version: 12.0.0.0.25
+- serviceName: project.dada_cp4i.sftp.connections:SFTP_Test
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
 - serviceName: project.dada_cp4i.soap.connections:tests111
   packages:
   - name: DADA_CP4IProject
