@@ -90,22 +90,6 @@ services:
     version: "1.0"
   - name: WmSalesforceProvider
     version: 12.0.0.0.25
-- serviceName: project.dada_cp4i.soap.connectors.SOAPTest_.connectors:Soap_WSDL_PortType_SOAPTest
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.25
-- serviceName: project.dada_cp4i.soap.connections:tests111
-  packages:
-  - name: DADA_CP4IProject
-    version: "1.0"
-  - name: TPP11
-    version: "1.0"
-  - name: WmSalesforceProvider
-    version: 12.0.0.0.25
 - serviceName: project.dada_cp4i.soap.connectors.SOAP_Test121_.connectors:SOAP_WSDL_PortType_mathIntTest
   packages:
   - name: DADA_CP4IProject
@@ -118,6 +102,14 @@ services:
   packages:
   - name: WmPublic
     version: 12.1.0.0.1223
+- serviceName: project.dada_cp4i.soap.connections:tests111
+  packages:
+  - name: DADA_CP4IProject
+    version: "1.0"
+  - name: TPP11
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 12.0.0.0.25
 configurationVariables:
   jdbc.SAP TxStore Pool.maxConns: "10"
   jdbcfunc.SAPTxStore.failFastMode: false
