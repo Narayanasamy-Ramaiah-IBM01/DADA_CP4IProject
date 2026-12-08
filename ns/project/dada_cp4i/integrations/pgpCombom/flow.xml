@@ -282,7 +282,7 @@
   <DATA ENCODING="XMLValues" I18N="true">
 
 <Values version="2.0">
-  <value name="xml">project.privatetest.pgp.connections:PGP_RSA_key</value>
+  <value name="xml">project.dada_cp4i.pgp.connections:PGP_Key</value>
 </Values>
 </DATA>
 </MAPSET>
@@ -847,7 +847,7 @@
   <DATA ENCODING="XMLValues" I18N="true">
 
 <Values version="2.0">
-  <value name="xml">project.privatetest.pgp.connections:PGP_RSA_key</value>
+  <value name="xml">project.dada_cp4i.pgp.connections:PGP_Key</value>
 </Values>
 </DATA>
 </MAPSET>
