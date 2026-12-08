@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">sftpAccount</value>
+  <value name="node_nsName">project.dada_cp4i.sftp.connections:SFTP_Test</value>
+  <value name="node_pkg">DADA_CP4IProject</value>
+  <value name="is_public">false</value>
+  <record name="accountDetails" javaclass="com.wm.util.Values">
+    <null name="agentGroup"/>
+    <value name="agentId">726ac8ba3bc9475b9e9b48c153f2b219</value>
+    <value name="authenticationType">password</value>
+    <value name="compression">none</value>
+    <value name="compressionLevel">6</value>
+    <value name="connectionName">SFTP_Test</value>
+    <value name="connectionTimeout">0</value>
+    <value name="connectionType">sagcloud</value>
+    <value name="connectorID">sftpconnector</value>
+    <value name="connectorType">sftp</value>
+    <value name="hostName">demo.wftpserver.com</value>
+    <null name="instanceId"/>
+    <value name="maxDHKeySize">8192</value>
+    <value name="maximumRetries">6</value>
+    <value name="minDHKeySize">1024</value>
+    <value name="packageName">DADA_CP4IProject</value>
+    <value name="port">2222</value>
+    <value name="preferredKeyExchangeAlgorithm">ecdh-sha2-nistp256</value>
+    <value name="projectName">DADA_CP4I</value>
+    <value name="providerName">TechnologyConnector</value>
+    <value name="sessionTimeout">30</value>
+    <value name="strictHostKeyChecking">yes</value>
+    <null name="updateAsset"/>
+    <value name="userName">demo</value>
+  </record>
+  <value name="assetId">DADA_CP4IProject.project.dada_cp4i.sftp.connections:SFTP_Test</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="createdDate">2026-12-08T16:18:05.652489255Z</value>
+    <value name="lastModifiedDate">2026-12-08T16:18:05.652489255Z</value>
+  </record>
+</Values>
