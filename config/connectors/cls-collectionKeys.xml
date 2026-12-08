@@ -2,6 +2,7 @@
 <services>
     <cloudstreamsCollectionKeys serviceName="WmCloudStreams.SoapVS">
         <servicesKeys>
+            <keyDetails collectionKey="project.dada_cp4i.WmSalesforceProvider.com_webmethods_cloudstreams_salesforce_v53.operations.actions:SalsOUathTest" connectorServiceName="project.dada_cp4i.WmSalesforceProvider.com_webmethods_cloudstreams_salesforce_v53.operations.actions:SalsOUathTest"/>
             <keyDetails collectionKey="project.dada_cp4i.WmSalesforceProvider.com_webmethods_cloudstreams_salesforce_v53.operations.actions:TestCRM" connectorServiceName="project.dada_cp4i.WmSalesforceProvider.com_webmethods_cloudstreams_salesforce_v53.operations.actions:TestCRM"/>
         </servicesKeys>
     </cloudstreamsCollectionKeys>
