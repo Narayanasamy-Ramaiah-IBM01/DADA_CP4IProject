@@ -45,43 +45,43 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="lastModifiedBy">abhk</value>
-    <value name="lastModifiedDate">2026-09-10T05:41:31.794958191Z</value>
+    <value name="lastModifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="lastModifiedDate">2026-12-08T15:57:23.084832746Z</value>
     <value name="displayName">soapTest</value>
     <value name="description"></value>
     <array name="appList" type="record" depth="1">
       <record javaclass="com.wm.util.Values">
         <value name="providerName">TechnologyConnector</value>
-        <value name="id">SOAPTest</value>
+        <value name="id">SOAP_Test121</value>
       </record>
     </array>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
       <record name="/0" javaclass="com.wm.util.Values">
-        <value name="name">SOAPTest</value>
+        <value name="name">SOAP_Test121</value>
         <value name="itemType">APPS</value>
         <record name="operation" javaclass="com.wm.util.Values">
-          <value name="connectorID">SOAPTest</value>
+          <value name="connectorID">SOAP_Test121</value>
           <null name="description"/>
           <value name="isCustom">false</value>
           <value name="isDynamicOperation">false</value>
           <value name="isImportedOperation">false</value>
-          <value name="nsName">project.dada_cp4i.soap.connectors.SOAPTest_.connectors:Soap_WSDL_PortType_SOAPTest</value>
-          <value name="operationName">WSDL_PortType_SOAPTest</value>
+          <value name="nsName">project.dada_cp4i.soap.connectors.SOAP_Test121_.connectors:SOAP_WSDL_PortType_mathIntTest</value>
+          <value name="operationName">WSDL_PortType_mathIntTest</value>
           <value name="operationType">actions</value>
           <null name="packageName"/>
           <value name="projectName">project.dada_cp4i</value>
         </record>
-        <value name="id">SOAPTest</value>
+        <value name="id">SOAP_Test121</value>
         <value name="providerName">TechnologyConnector</value>
         <value name="allowCustomOperations">false</value>
         <value name="appType">soap</value>
         <Boolean name="hasAccount">true</Boolean>
         <record name="connection" javaclass="com.wm.util.Values">
-          <value name="connectionName">Soap_test</value>
+          <value name="connectionName">tests111</value>
           <value name="connectionType">soap</value>
           <null name="description"/>
         </record>
-        <value name="connectionNSName">project.dada_cp4i.soap.connections:Soap_test</value>
+        <value name="connectionNSName">project.dada_cp4i.soap.connections:tests111</value>
         <value name="connectionType">soap</value>
         <value name="type">soap</value>
         <value name="version">V_12_1</value>
@@ -97,6 +97,7 @@
         <Boolean name="allowDeleteApplication">false</Boolean>
         <Boolean name="allowUpdateApplication">false</Boolean>
         <Boolean name="listenerEnabled">false</Boolean>
+        <double name="rank" type="Double">1.2000000000000002</double>
         <Boolean name="serviceReferenceResolved">true</Boolean>
         <array name="map" type="object" depth="1" javaclass="java.lang.Object">
         </array>
@@ -110,17 +111,12 @@
         </array>
         <array name="outputMap" type="object" depth="1" javaclass="java.lang.Object">
         </array>
-        <null name="mapSet"/>
+        <array name="mapSet" type="object" depth="1" javaclass="java.lang.Object">
+        </array>
         <Boolean name="accountReferenceResolved">true</Boolean>
-        <number name="ui_step_index" type="Long">1</number>
-        <value name="nodePathNew">0</value>
-        <number name="nodeIndex" type="Long">0</number>
-        <number name="lineNumberForDebug" type="Long">1</number>
-        <Boolean name="xmlMapsetSupported">true</Boolean>
-        <null name="outputMapSet"/>
       </record>
     </record>
-    <value name="modifiedBy">abhk</value>
+    <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
   </record>
   <value name="svc_in_validator_options">none</value>
   <value name="svc_out_validator_options">none</value>

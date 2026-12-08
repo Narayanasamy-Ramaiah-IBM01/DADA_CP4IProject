@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<FLOW VERSION="3.2" CLEANUP="false">
+<FLOW VERSION="3.2" CLEANUP="true">
   <COMMENT></COMMENT>
 
   <!-- nodes -->
 
-<INVOKE NAME="Invoke soap:SOAPTest" TIMEOUT="" SERVICE="project.dada_cp4i.soap.connectors.SOAPTest_.connectors:Soap_WSDL_PortType_SOAPTest" VALIDATE-IN="" VALIDATE-OUT="">
+<INVOKE NAME="Invoke soap:SOAP_Test121" TIMEOUT="" SERVICE="project.dada_cp4i.soap.connectors.SOAP_Test121_.connectors:SOAP_WSDL_PortType_mathIntTest" VALIDATE-IN="" VALIDATE-OUT="">
   <COMMENT></COMMENT>
 
   <!-- nodes -->
 
-<MAP MODE="INPUT">
+<MAP NAME="Invoke predefined:TechnologyConnector" MODE="INPUT">
   <COMMENT></COMMENT>
   <MAPTARGET>
 
@@ -25,23 +25,23 @@
     <value name="form_qualified">false</value>
     <value name="is_global">false</value>
     <value name="modifiable">true</value>
-    <value name="rec_ref">project.dada_cp4i.soap.connectors.SOAPTest_.docTypes:Soap_WSDL_PortType_SOAPTest_Input</value>
+    <value name="rec_ref">project.dada_cp4i.soap.connectors.SOAP_Test121_.docTypes:SOAP_WSDL_PortType_mathIntTest_Input</value>
     <array name="rec_fields" type="record" depth="1">
       <record javaclass="com.wm.util.Values">
         <value name="node_type">record</value>
         <value name="node_subtype">unknown</value>
         <value name="is_public">false</value>
-        <value name="field_name">tns:SOAPTest</value>
+        <value name="field_name">tns:mathIntTest</value>
         <value name="field_type">recref</value>
         <value name="field_dim">0</value>
         <value name="field_opt">true</value>
         <value name="nillable">false</value>
-        <value name="field_xmlns">https://ipaascle.int-aws-us.webmethods.io/integration/wsd/Soap_WSDL</value>
+        <value name="field_xmlns">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/wsd/SOAP_WSDL</value>
         <value name="form_qualified">false</value>
         <value name="is_global">false</value>
         <value name="rec_closed">true</value>
         <value name="modifiable">true</value>
-        <value name="rec_ref">project.dada_cp4i.soap.connectors.SOAPTest_.docTypes:docTypeRef_tns_SOAPTest</value>
+        <value name="rec_ref">project.dada_cp4i.soap.connectors.SOAP_Test121_.docTypes:docTypeRef_tns_mathIntTest</value>
       </record>
       <record javaclass="com.wm.util.Values">
         <value name="node_type">record</value>
@@ -2208,23 +2208,10 @@
   <DATA ENCODING="XMLValues" I18N="true">
 
 <Values version="2.0">
-  <value name="xml">project.dada_cp4i.soap.connections:Soap_test</value>
+  <value name="xml">project.dada_cp4i.soap.connections:tests111</value>
 </Values>
 </DATA>
 </MAPSET>
-
-<MAPSET NAME="Setter" OVERWRITE="true" VARIABLES="false" GLOBALVARIABLES="false" FIELD="/auth;2;0/transport;2;0/pass;1;0">
-  <DATA ENCODING="XMLValues" I18N="true">
-
-<Values version="2.0">
-  <value name="xml">Esbtest2@123</value>
-</Values>
-</DATA>
-</MAPSET>
-</MAP>
-
-<MAP MODE="OUTPUT">
-  <COMMENT></COMMENT>
 </MAP>
 </INVOKE>
 </FLOW>
