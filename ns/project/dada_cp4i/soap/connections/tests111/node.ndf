@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">soap</value>
+  <value name="node_nsName">project.dada_cp4i.soap.connections:tests111</value>
+  <value name="node_pkg">DADA_CP4IProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">DADA_CP4IProject.project.dada_cp4i.soap.connections:tests111</value>
+  <value name="connectionName">tests111</value>
+  <value name="description"></value>
+  <value name="connectorNSName">project.dada_cp4i.soap.connectors:SOAP_Test121</value>
+  <value name="port">SOAP_WSDL_Port</value>
+  <value name="url">https://prod497105.a-yqb-c1.int.ipaas.automation.ibm.com/integration/ws/v2/flaa926398fbf9431284c22cbb97986820/SOAP_WSDL/SOAP_WSDL_Port</value>
+  <value name="timeout">30000</value>
+  <value name="transportType">Basic</value>
+  <value name="transportUser">DADA-AUTO</value>
+  <value name="transportPass">project.dada_cp4i.soap.connections.tests111.transportPass</value>
+  <value name="transportServerCertsKeystoreAlias"></value>
+  <value name="transportServerCertsKeyAlias"></value>
+  <value name="messageUser"></value>
+  <value name="messagePass"></value>
+  <value name="messageServerCertsKeystoreAlias"></value>
+  <value name="messageServerCertsKeyAlias"></value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="createdDate">2026-12-08T15:56:50.566126310Z</value>
+    <value name="lastModifiedDate">2026-12-08T15:56:50.566126310Z</value>
+  </record>
+</Values>
