@@ -5,6 +5,10 @@ runtimes:
   assets:
   - name: abhk10thSept
     type: DAF
+- runtimeAlias: DADA_CP4I_ERT
+  assets:
+  - name: DADA_CP4IProject.project.dada_cp4i.ftp.connections:ftp_test_2_acc
+    type: connection
 - runtimeAlias: Cloud Runtime
   assets:
   - name: DADA_CP4IProject.project.dada_cp4i.ftp.connections:ftp_test_2_acc
