@@ -5,15 +5,13 @@
   <value name="node_subtype">ftpAccount</value>
   <value name="node_nsName">project.dada_cp4i.ftp.connections:ftp_test_2_acc</value>
   <value name="node_pkg">DADA_CP4IProject</value>
-  <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">abhk</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">    <value name="createdBy">abhk</value>
     <value name="createdDate">2026-09-10T06:33:45.168645010Z</value>
-    <value name="modifiedBy">narayanasamy.ramaiah@ibm.com</value>
-    <value name="lastModifiedDate">2026-11-19T07:12:05.323716513Z</value>
+    <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="lastModifiedDate">2026-12-14T05:33:17.283228294Z</value>
   </record>
   <value name="is_public">false</value>
-  <record name="accountDetails" javaclass="com.wm.util.Values">
-    <null name="agentGroup"/>
+  <record name="accountDetails" javaclass="com.wm.util.Values">    <null name="agentGroup"/>
     <value name="agentId">f5e4ce046633424f9a188611f23b0aa8</value>
     <value name="connectionName">ftp_test_2_acc</value>
     <value name="connectionType">sagcloud</value>
