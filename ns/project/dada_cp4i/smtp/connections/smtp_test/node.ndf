@@ -9,7 +9,7 @@
     <value name="createdBy">abhk</value>
     <value name="createdDate">2026-09-10T06:31:17.066457562Z</value>
     <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
-    <value name="lastModifiedDate">2026-12-08T15:50:12.009269375Z</value>
+    <value name="lastModifiedDate">2026-12-15T09:16:07.549121341Z</value>
   </record>
   <value name="is_public">false</value>
   <value name="assetId">DADA_CP4IProject.project.dada_cp4i.smtp.connections:smtp_test</value>
