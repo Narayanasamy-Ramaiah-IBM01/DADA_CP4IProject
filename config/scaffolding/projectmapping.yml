@@ -1,13 +1,13 @@
 version: "1.0"
 projectName: DADA_CP4IProject
 runtimes:
-- runtimeAlias: Cloud Execution
+- runtimeAlias: Cloud Designtime
   assets:
   - name: summationWorkflow
     type: workflow
     uid: fl48cf8443b9b74899b9ed0e3b509007cd
     stepId: a0
-    reference: edge.flowserviceexecution1668654173463.integrations:summationFlowService
+    reference: project.dada_cp4i.integrations:CSOAuth
 - runtimeAlias: abhiERT
   assets:
   - name: abhk10thSept
