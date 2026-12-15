@@ -1,6 +1,13 @@
 version: "1.0"
 projectName: DADA_CP4IProject
 runtimes:
+- runtimeAlias: Cloud Execution
+  assets:
+  - name: summationWorkflow
+    type: workflow
+    uid: fl48cf8443b9b74899b9ed0e3b509007cd
+    stepId: a0
+    reference: edge.flowserviceexecution1668654173463.integrations:summationFlowService
 - runtimeAlias: abhiERT
   assets:
   - name: abhk10thSept
@@ -8,8 +15,8 @@ runtimes:
 - runtimeAlias: DADA_CP4I_ERT
   assets:
   - name: DADA_CP4IProject.project.dada_cp4i.ftp.connections:ftp_test_2_acc
-    type: connection
+    type: DAF
 - runtimeAlias: Cloud Runtime
   assets:
   - name: DADA_CP4IProject.project.dada_cp4i.ftp.connections:ftp_test_2_acc
-    type: connection
+    type: DAF
