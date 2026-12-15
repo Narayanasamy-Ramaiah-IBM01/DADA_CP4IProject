@@ -5,6 +5,12 @@
   <value name="node_subtype">sftpAccount</value>
   <value name="node_nsName">project.dada_cp4i.sftp.connections:SFTP_Test</value>
   <value name="node_pkg">DADA_CP4IProject</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
+    <value name="createdDate">2026-12-08T16:18:05.652489255Z</value>
+    <value name="lastModifiedDate">2026-12-15T09:13:22.502011357Z</value>
+  </record>
   <value name="is_public">false</value>
   <record name="accountDetails" javaclass="com.wm.util.Values">
     <null name="agentGroup"/>
@@ -31,12 +37,8 @@
     <value name="strictHostKeyChecking">yes</value>
     <null name="updateAsset"/>
     <value name="userName">demo</value>
+    <value name="passwordChanged">true</value>
   </record>
   <value name="assetId">DADA_CP4IProject.project.dada_cp4i.sftp.connections:SFTP_Test</value>
-  <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">Narayanasamy.Ramaiah@ibm.com</value>
-    <value name="modifiedBy">Narayanasamy.Ramaiah@ibm.com</value>
-    <value name="createdDate">2026-12-08T16:18:05.652489255Z</value>
-    <value name="lastModifiedDate">2026-12-08T16:18:05.652489255Z</value>
-  </record>
+  <value name="updateRSD">true</value>
 </Values>
